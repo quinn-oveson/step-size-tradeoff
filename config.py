@@ -25,14 +25,14 @@ p0 = [1, 1, 1]
 # transient (how many time units to discard)
 discard = 20
 
+# gap between train and test in time units
+gap = 3
+
 # number of time units to run
-n = 1000 + discard
+n = 1000 + discard + gap
 
 # save_every
 save_every = int(min(step_sizes) / h)
-
-# gap between train and test in time units
-gap = 3
 
 # train-test split
 test_size = 0.2
