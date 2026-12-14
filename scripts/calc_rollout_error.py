@@ -21,7 +21,7 @@ for degree in degrees:
         # read in data
         rollout_data = np.load(filename)
         state_history = rollout_data["state_history"]
-        lead_times = rollout_data["lead_times"]
+        lead_times = np.round(rollout_data["lead_times"], 2)
         initial_state_idx = rollout_data["initial_state_idx"]
 
         # calculate k
@@ -32,7 +32,7 @@ for degree in degrees:
 
         # save data to dict
         model_dict = {"degree": [degree]*len(lead_times), "step_size": [step_size]*len(lead_times), 
-                      "lead_times": lead_times, "rmses": rmses, "nan_fraction": nan_fraction}
+                      "lead_time": lead_times, "rmse": rmses, "nan_fraction": nan_fraction}
         # this lets us add twin models to this dataframe later and distinguish between them
         model_dict["kind"] = ["poly"]*len(lead_times)
 
