@@ -1,13 +1,14 @@
 import numpy as np
-from config import *
+import config as cfg
+import os
 
 def f(p, t):
     x = p[0]
     y = p[1]
     z = p[2]
-    dx = sigma * (y - x)
-    dy = x * (rho - z) - y
-    dz = x * y - beta * z
+    dx = cfg.sigma * (y - x)
+    dy = x * (cfg.rho - z) - y
+    dz = x * y - cfg.beta * z
     return np.array([dx, dy, dz])
 
 # from by Numerical Methods for IVP lab (ACME Vol 4)
@@ -38,6 +39,7 @@ def rk4(f, p0, t):
         sol[i, :] = sol[i - 1, :] + (h/6)*(K1 + 2*K2 + 2*K3 + K4)
     return sol
 
-t = np.arange(0, n, h)
-data_raw = rk4(f, p0, t)
+os.makedirs("./data/", exist_ok=True)
+t = np.arange(0, cfg.n, cfg.h)
+data_raw = rk4(f, cfg.p0, t)
 np.save("./data/data_raw.npy", data_raw)
