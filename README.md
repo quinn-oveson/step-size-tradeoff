@@ -1,5 +1,5 @@
-## More Steps or Harder Steps? 
-# The step-size tradeoff in learned forecasts of chaotic systems
+# More Steps or Harder Steps? 
+## The step-size tradeoff in learned forecasts of chaotic systems
 
 Machine-learning weather models forecast by feeding their own predictions back into themselves. Taking small steps steps means having to take many steps, so errors compound more often; large steps mean fewer steps, but each one is harder to learn. Leading models have made opposite choices: GraphCast uses a fixed 6-hour step, while Pangu-Weather combines models with steps of up to 24 hours to reduce the number of steps ("hierarchical temporal aggregation"). 
 
