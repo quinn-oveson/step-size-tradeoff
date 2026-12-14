@@ -1,0 +1,39 @@
+"""
+Settings for Models
+"""
+# model step sizes 
+step_sizes = [0.01, 0.02, 0.04, 0.08, 0.16, 0.32, 0.64]
+# polynomial degree
+degree = 3
+
+"""
+Settings for Data Generation
+"""
+# Lorenz parameters
+sigma = 10
+rho = 28
+beta = 8/3
+
+# RK4 internal step size
+h = 0.001
+# verification h
+h_ver = 0.0005
+
+# initial point
+p0 = [1, 1, 1]
+
+# transient (how many time units to discard)
+discard = 20
+
+# number of time units to run
+n = 1000 + discard
+
+# save_every
+save_every = min(step_sizes)
+
+# gap between train and test in time units
+gap = 3
+
+# train-test split
+test_size = 0.2
+
