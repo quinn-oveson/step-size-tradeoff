@@ -32,7 +32,7 @@ gap = 3
 n = 1000 + discard + gap
 
 # save_every
-save_every = int(min(step_sizes) / h)
+save_every = round(min(step_sizes) / h)
 
 # train-test split
 test_size = 0.2
