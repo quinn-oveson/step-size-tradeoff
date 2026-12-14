@@ -29,7 +29,7 @@ discard = 20
 n = 1000 + discard
 
 # save_every
-save_every = min(step_sizes)
+save_every = int(min(step_sizes) / h)
 
 # gap between train and test in time units
 gap = 3
