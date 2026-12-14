@@ -4,7 +4,7 @@ Settings for Models
 # model step sizes 
 step_sizes = [0.01, 0.02, 0.04, 0.08, 0.16, 0.32, 0.64]
 # polynomial degree
-degree = 3
+degree = 4
 
 """
 Settings for Data Generation
@@ -37,3 +37,10 @@ save_every = round(min(step_sizes) / h)
 # train-test split
 test_size = 0.2
 
+"""
+Settings for Rollout
+"""
+# time to rollout to
+T = 25.6
+# threshold for marking forecasts as diverged (distance from origin)
+divergence_threshold = 150
