@@ -1,5 +1,6 @@
 import numpy as np
 from config import *
+import pandas as pd
 
 raw_data = np.load("./data/data_raw.npy")
 
@@ -19,17 +20,7 @@ test_mask = new_t >= last_train_point + gap
 train = data[train_mask][::save_every]
 test = data[test_mask][::save_every]
 
-# downsample to smallest modeled step size
-train_x = train[:, 0]
-train_y = train[:, 1]
-train_z = train[:, 2]
+np.save("./data/train.npy", train)
+np.save("./data/test.npy", test)
 
-test_x = test[:, 0]
-test_y = test[:, 1]
-test_z = test[:, 2]
-
-# find ks for pair creation
-ks = []
-for step_size in step_sizes:
-    k = step_size / min(step_sizes)
-
+print(f"Successfully saved train and test data. Shapes are train: {np.shape(train)} and test: {np.shape(test)}")
