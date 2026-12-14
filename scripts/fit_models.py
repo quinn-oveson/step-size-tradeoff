@@ -1,5 +1,7 @@
+"""Run from top folder using python -m scripts.fit_models"""
+
 import numpy as np
-from poly_step_model import PolyStepModel
+from src.poly_step_model import PolyStepModel
 import config as cfg
 
 # time spacing of data to pass into PolyStepModels

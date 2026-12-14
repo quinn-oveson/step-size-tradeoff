@@ -1,3 +1,5 @@
+"""Run from top folder using python -m scripts.process_data"""
+
 import numpy as np
 import config as cfg
 

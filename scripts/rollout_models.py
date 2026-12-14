@@ -1,7 +1,9 @@
+"""Run from top folder using python -m scripts.rollout_models"""
+
 import numpy as np
 import config as cfg
-from poly_step_model import PolyStepModel
-from rollout import rollout
+from src.poly_step_model import PolyStepModel
+from src.rollout import rollout
 
 # time spacing of data to pass into PolyStepModels
 data_step_size = min(cfg.step_sizes)
