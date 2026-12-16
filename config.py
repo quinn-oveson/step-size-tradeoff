@@ -17,7 +17,8 @@ beta = 8/3
 # RK4 internal step size
 h = 0.001
 # verification h
-h_ver = 0.0005
+h_ver = 0.0001
+h_ver2 = 0.00005
 
 # initial point
 p0 = [1, 1, 1]
@@ -30,6 +31,7 @@ gap = 3
 
 # number of time units to run
 n = 1000 + discard + gap
+n_ver = 25.6
 
 # save_every
 save_every = round(min(step_sizes) / h)
